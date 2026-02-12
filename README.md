@@ -16,10 +16,24 @@ A Python package for visualizing spatial omics data with hexagonal to square gri
 
 ## Installation
 
+### Option 1: Using Conda (Recommended)
+
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/omics_viz.git
-cd omics_viz
+git clone https://github.com/a2soliman/omics-viz.git
+cd omics-viz
+
+# Create and activate conda environment
+conda env create -f environment.yml
+conda activate omics-viz
+```
+
+### Option 2: Using pip
+
+```bash
+# Clone the repository
+git clone https://github.com/a2soliman/omics-viz.git
+cd omics-viz
 
 # Install in development mode
 pip install -e .
